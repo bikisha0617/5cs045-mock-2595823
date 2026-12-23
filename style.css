@@ -1,0 +1,17 @@
+*{
+	background-color: lightgray;
+}
+h1{
+	color: green;
+	text-align: center;
+	text-decoration: underline;
+}
+
+.card{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	gap: 2rem;
+	border: 1px green;
+	padding: 1rem;
+	background-color: white;
+}
